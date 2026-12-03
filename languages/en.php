@@ -1,5 +1,6 @@
 <?php
+
 return [
-  'pwned:usermessage' => "Your current password has appeared in data breaches (%s times). Please choose a stronger password.",
+	'pwned:usermessage' => 'Your password has been found in known data breaches. Reported occurrences: %s. Please change it in your account settings.',
+	'pwned:newpassword' => 'This password has been found in known data breaches. Reported occurrences: %s. Please choose a different password.',
 ];
- ?>
